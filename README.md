@@ -73,21 +73,37 @@ Open http://localhost:5173
 - Demo data is shared by all demo users
 
 ## AI Development Experience (Code0)
-### Task 1: [name]
-- What I asked:
-- How Code0 helped:
-- What I checked myself:
-- Final result:
 
-### Task 2: [name]
-(same four points)
+### Task 1: Understanding the project
+- What I asked: Explain how this project works, from the React page to MongoDB.
+- How Code0 helped: It read my files and explained the flow: page, api.js, route, controller, model, MongoDB.
+- What I checked myself: I opened api.js, server.js and the controller and followed the "add appliance" steps.
+- Final result: [write: it matched my code / what was different]
 
-### Task 3: [name]
-(same four points)
+![Task 1](screenshots/code0-task1.png)
 
-### Task 4: [name]
-(same four points)
+### Task 2: Reviewing login and sign up
+- What I asked: Review authController.js and authMiddleware.js and suggest one small improvement.
+- How Code0 helped: It explained password hashing and tokens, and suggested cleaning the email once in signup and using it everywhere.
+- What I checked myself: I tried a wrong password and signed up twice with the same email.
+- Final result: [Pass/Fail]. I have not applied the suggestion, because emails are already saved in lowercase.
+
+![Task 2](screenshots/code0-task2.png)
+
+### Task 3: Test cases for appliances
+- What I asked: Give me test cases for adding, editing and deleting an appliance, including wrong inputs.
+- How Code0 helped: It gave test ideas and Node test scripts.
+- What I checked myself: I saw that some scripts were wrong (status is calculated in the controller, and updateOne does not validate by default), so I tested on the website.
+- Final result: Add [Pass/Fail], edit [Pass/Fail], delete [Pass/Fail], empty name [Pass/Fail], interval 0 [Pass/Fail].
+
+![Task 3](screenshots/code0-task3.png)
+
+### Task 4: Showing the rupee sign
+- What I asked: Show ₹ before the cost in Service History.
+- How Code0 helped: It changed one line in ServiceHistory.jsx.
+- What I checked myself: I opened the Service History page and looked at the cost column.
+- Final result: [Pass/Fail]
+
+![Task 4](screenshots/code0-task4.png)
 
 
-## Live Demo
-[add your Render link]

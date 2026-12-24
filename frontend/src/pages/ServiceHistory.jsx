@@ -83,7 +83,7 @@ export default function ServiceHistory() {
                 <td>{s.applianceId?.name}</td>
                 <td>{showDate(s.serviceDate)}</td>
                 <td>{s.provider}</td>
-                <td>{s.cost}</td>
+                <td>{s.cost != null ? "₹ " + s.cost : ""}</td>
                 <td>{s.description}</td>
                 <td>
                   <button onClick={() => setForm({ ...empty, ...s, applianceId: s.applianceId?._id || "", serviceDate: s.serviceDate.slice(0, 10), cost: s.cost ?? "" })}>Edit</button>
