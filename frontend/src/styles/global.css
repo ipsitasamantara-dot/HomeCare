@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #F5F7F4; color: #24342F; }
+.layout { display: flex; min-height: 100vh; }
+nav { width: 220px; flex-shrink: 0; background: #173F35; padding: 20px; color: white; }
+nav a { display: block; color: white; text-decoration: none; padding: 10px; border-radius: 10px; }
+nav a.active { background: #2E8068; }
+main { flex: 1; padding: 24px; min-width: 0; }
+.card { background: white; border-radius: 12px; padding: 16px; margin: 12px 0; box-shadow: 0 2px 8px #0001; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+label { display: block; margin-bottom: 10px; }
+input, select, textarea { display: block; width: 100%; max-width: 400px; padding: 8px; margin: 4px 0; border: 1px solid #ccc; border-radius: 10px; }
+button, .button { display: inline-block; background: #2E8068; color: white; border: 0; padding: 9px 16px; margin: 4px 8px 4px 0; border-radius: 10px; text-decoration: none; cursor: pointer; }
+button.light { background: #ddd; color: #24342F; }
+.badge { padding: 3px 10px; border-radius: 12px; font-size: 13px; color: white; }
+.up-to-date { background: #2E8068; }
+.due-soon { background: #E9A23B; }
+.overdue { background: #D9534F; }
+.error { color: #D9534F; }
+.table { overflow-x: auto; }
+table { width: 100%; background: white; border-collapse: collapse; }
+th, td { padding: 10px; border-bottom: 1px solid #eee; text-align: left; }
+.welcome { max-width: 420px; margin: 80px auto; text-align: center; }
+@media (max-width: 700px) {
+  .layout { flex-direction: column; }
+  nav { width: 100%; }
+  main { padding: 14px; }
+}
+
+/* First screen */
+.hero { min-height: 100vh; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 48px; padding: 24px; background: linear-gradient(135deg, #173F35, #2E8068); }
+.intro { color: white; max-width: 420px; }
+.intro h1 { font-size: 46px; margin: 0; }
+.auth { background: white; border-radius: 20px; padding: 28px; width: 100%; max-width: 360px; text-align: center; box-shadow: 0 20px 50px #0005; }
+.auth input, .auth button { display: block; width: 100%; max-width: none; margin: 10px 0; padding: 12px; }
+.auth button.demo { background: #E9A23B; font-size: 17px; font-weight: bold; }
